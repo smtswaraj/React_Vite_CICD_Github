@@ -1,3 +1,4 @@
+import { useState } from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "./App.css";
@@ -63,21 +64,23 @@ const skills = [
 const currentYear = new Date().getFullYear();
 
 function App() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <>
       <nav className="navbar navbar-expand-lg fixed-top glass-nav">
         <div className="container">
           <a className="navbar-brand fw-semibold" href="#home">Swaraj Nayak<span className="brand-dot">.</span></a>
-          <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-label="Toggle navigation">
+          <button className="navbar-toggler" type="button" aria-controls="navLinks" aria-expanded={menuOpen} aria-label="Toggle navigation" onClick={() => setMenuOpen(open => !open)}>
             <span className="navbar-toggler-icon"></span>
           </button>
-          <div className="collapse navbar-collapse" id="navLinks">
+          <div className={`collapse navbar-collapse${menuOpen ? " show" : ""}`} id="navLinks">
             <div className="navbar-nav ms-auto align-items-lg-center gap-lg-3">
-              <a className="nav-link" href="#about">About</a>
-              <a className="nav-link" href="#skills">Skills</a>
-              <a className="nav-link" href="#projects">Projects</a>
-              <a className="nav-link" href="#contact">Contact</a>
-              <a className="btn btn-dark btn-sm rounded-pill px-3" href="https://github.com/smtswaraj" target="_blank" rel="noreferrer">GitHub <i className="bi bi-arrow-up-right"></i></a>
+              <a className="nav-link" href="#about" onClick={() => setMenuOpen(false)}>About</a>
+              <a className="nav-link" href="#skills" onClick={() => setMenuOpen(false)}>Skills</a>
+              <a className="nav-link" href="#projects" onClick={() => setMenuOpen(false)}>Projects</a>
+              <a className="nav-link" href="#contact" onClick={() => setMenuOpen(false)}>Contact</a>
+              <a className="btn btn-dark btn-sm rounded-pill px-3" href="https://github.com/smtswaraj" target="_blank" rel="noreferrer" onClick={() => setMenuOpen(false)}>GitHub <i className="bi bi-arrow-up-right"></i></a>
             </div>
           </div>
         </div>
