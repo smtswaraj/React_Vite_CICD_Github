@@ -1,8 +1,6 @@
-import React from "react";
-import { createRoot } from "react-dom/client";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
-import "./style.css";
+import "./App.css";
 
 const projects = [
   {
@@ -61,6 +59,8 @@ const skills = [
   ["AI & GenAI", "RAG", "LangChain", "Ollama", "Embeddings", "MCP"],
   ["Data & Tools", "MySQL", "SQL", "ChromaDB", "Git", "GitHub", "Docker"]
 ];
+
+const currentYear = new Date().getFullYear();
 
 function App() {
   return (
@@ -170,9 +170,9 @@ function App() {
           </div>
         </section>
       </main>
-      <footer><div className="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© {new Date().getFullYear()} Swaraj Nayak</span><span>Designed with clarity and purpose.</span></div></footer>
+      <footer><div className="container d-flex flex-column flex-md-row justify-content-between gap-2"><span>© {currentYear} Swaraj Nayak</span><span>Designed with clarity and purpose.</span></div></footer>
     </>
   );
 }
 
-createRoot(document.getElementById("root")).render(<App />);
+export default App;
