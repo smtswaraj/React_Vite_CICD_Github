@@ -8,7 +8,7 @@ function Navbar() {
     <nav className="navbar navbar-expand-lg fixed-top glass-nav">
       <div className="container">
         <a className="navbar-brand fw-semibold" href="#home">
-          Swaraj Nayak<span className="brand-dot">.</span>
+          Swaraj NayakK<span className="brand-dot">.</span>
         </a>
         <button
           className="navbar-toggler"
