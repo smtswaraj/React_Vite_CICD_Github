@@ -9,8 +9,8 @@ function ContactSection() {
           <span>useful together.</span>
         </h2>
         <p className="lead-copy">
-          Interested in a junior Python or Django opportunity, or want to
-          discuss a project? Feel free to reach out.
+          Looking for an experienced Python or Django developer with 6+ years
+          of experience, or want to discuss a project? Feel free to reach out.
         </p>
         <div className="d-flex flex-wrap justify-content-center gap-2 mt-4">
           <a className="btn btn-dark rounded-pill px-4" href="tel:+917978441057">
