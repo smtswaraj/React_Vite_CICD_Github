@@ -9,10 +9,10 @@ function AboutSection() {
           <span>Curiosity for what’s next.</span>
         </h2>
         <p className="lead-copy">
-          My primary focus is Python and Django backend development. I build
-          personal projects to practise application development, APIs and
-          integrations, while expanding into Generative AI through RAG, local
-          language models and MCP-based tool workflows.
+          With 6+ years of experience in software development, my primary focus
+          is Python and Django backend engineering. I build reliable
+          applications, APIs and integrations, while expanding into Generative
+          AI through RAG, local language models and MCP-based tool workflows.
         </p>
         <div className="about-links">
           <a href="https://github.com/smtswaraj" target="_blank" rel="noreferrer">
